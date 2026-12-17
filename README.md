@@ -22,6 +22,16 @@ Total: **538** lines of code across **17** files in the top 5 languages.
 | Toml | 30 | 0 | 5 | 1 |
 | Markdown | 0 | 43 | 24 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **2.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/gergelyk/bkp>
@@ -39,12 +49,12 @@ Total: **538** lines of code across **17** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last720d | 2024-12-26 | 0 | 0 | 0 | 0 | 0 | 2 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last720d | 2024-12-27 | 0 | 0 | 0 | 0 | 0 | 2 |
 
 ## Improve this data
 
@@ -55,4 +65,4 @@ Install metadata for bkp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:35:38Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:28:41Z._
